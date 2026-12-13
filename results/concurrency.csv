@@ -1,0 +1,4 @@
+mode,readers,duration_sec,reads_per_sec,read_locked_errors,writes_per_sec,write_locked_errors
+DELETE,3,5,189,410,118,55
+WAL,3,5,50696,0,389,0
+MEMORY,3,5,1122,368,243,740

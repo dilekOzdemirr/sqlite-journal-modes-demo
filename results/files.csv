@@ -1,0 +1,4 @@
+mode,connection_open,during_transaction,after_commit,after_close
+DELETE,(none),files_DELETE.db-journal (365 KB),(none),(none)
+WAL,"files_WAL.db-wal (382 KB), files_WAL.db-shm (32 KB)","files_WAL.db-wal (382 KB), files_WAL.db-shm (32 KB)","files_WAL.db-wal (748 KB), files_WAL.db-shm (32 KB)",(none)
+MEMORY,(none),(none),(none),(none)

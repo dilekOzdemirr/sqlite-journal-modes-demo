@@ -1,0 +1,4 @@
+mode,bulk_rows,bulk_sec,bulk_rows_per_sec,commit_rows,commit_each_full_sec,commit_each_full_tps,commit_each_normal_sec,commit_each_normal_tps
+DELETE,100000,0.1521,657615,5000,42.481,118,37.423,134
+WAL,100000,0.4263,234563,5000,11.071,452,0.139,36075
+MEMORY,100000,0.1129,885437,5000,11.735,426,11.752,425
